@@ -1,0 +1,242 @@
+{
+ "briefs": [
+  {
+   "region": "ASIA",
+   "text": "China military: India border stable, repeats Arunachal claim - The Week"
+  },
+  {
+   "region": "ASIA",
+   "text": "S Korea extends K-ETA exemption through 2027 - reports 26 Nov"
+  },
+  {
+   "region": "ASIA",
+   "text": "Maldives opens e-Gates to 46 nationalities, 6-second clearance - reports 26 Nov"
+  },
+  {
+   "region": "ASIA",
+   "text": "RoboSense LiDAR sales up 423% to 427,800 units in 9 months - company results"
+  },
+  {
+   "region": "ASIA",
+   "text": "Pine Labs rolls out 2 AI agents to Indian merchants - Business Standard"
+  },
+  {
+   "region": "ASIA",
+   "text": "XPENG unveils Turing AI architecture VLA 3.0 at AI Day - XPENG"
+  },
+  {
+   "region": "ASIA",
+   "text": "Apple pulls MiniMax Talkie app after child-safety reports - 9to5Mac"
+  },
+  {
+   "region": "ASIA",
+   "text": "Cosine Robots raises Rs 22.36 crore in Avaana-led round - India Today"
+  },
+  {
+   "region": "EUROPE",
+   "text": "5 killed in Ukraine drone attack in occupied Zaporizhzhia - Naharnet"
+  },
+  {
+   "region": "EUROPE",
+   "text": "Belgian court rejects surgeon's Gaza evacuation plea - Yeni Safak"
+  },
+  {
+   "region": "EUROPE",
+   "text": "Bournemouth beat Celta 2-1 with 10 men, perfect record - CNA"
+  },
+  {
+   "region": "EUROPE",
+   "text": "Juventus thrash Omonia 4-1, move second in Europa League - Reuters"
+  },
+  {
+   "region": "EUROPE",
+   "text": "Marseille beat Levski 1-0 on Gouiri penalty - Reuters"
+  },
+  {
+   "region": "EUROPE",
+   "text": "Milan rally from 2-0 down to win 4-2 at Olympiacos - Reuters"
+  },
+  {
+   "region": "EUROPE",
+   "text": "Celtic beat Torreense 2-1 in Europa League - UEFA"
+  },
+  {
+   "region": "AMERICAS",
+   "text": "800,000+ lose power as 400+ Thanksgiving flights canceled - Yeni Safak"
+  },
+  {
+   "region": "AMERICAS",
+   "text": "Eagles stun Cowboys 39-38 on 59-yard FG with 3 seconds left - NY Post"
+  },
+  {
+   "region": "AFRICA",
+   "text": "Lagos dismisses postponement rumours, sanitation holds Saturday - Punch"
+  },
+  {
+   "region": "AFRICA",
+   "text": "Youth map Accra's polluted air in 5km run - MyJoyOnline"
+  },
+  {
+   "region": "AFRICA",
+   "text": "Kenya High Court clears KMPDC oral health guidelines - Citizen Digital"
+  },
+  {
+   "region": "AFRICA",
+   "text": "Ashanti police seize 79 parcels of narcotics, arrest 3 - 3News"
+  },
+  {
+   "region": "AFRICA",
+   "text": "Congo-Brazzaville hosts 5th Vox Eco forum on business climate - ADIAC"
+  },
+  {
+   "region": "MIDEAST",
+   "text": "West Bank: settlers torch car, soldiers arrest schoolchildren - Al Jazeera"
+  },
+  {
+   "region": "MIDEAST",
+   "text": "Israel starts new settlement road southeast of Bethlehem - Yeni Safak"
+  },
+  {
+   "region": "MIDEAST",
+   "text": "Gaza holds funeral for Hamas colonel Abu al-Awf and family - Al Jazeera"
+  },
+  {
+   "region": "WORLD",
+   "text": "London's £437m Smithfield museum opens Saturday - reports 26 Nov"
+  },
+  {
+   "region": "OCEANIA",
+   "text": "76% of Australian adults mistook AI content for real - survey"
+  },
+  {
+   "region": "OCEANIA",
+   "text": "NZ to charge parking at 8 conservation sites, NZ$3m a year - reports 26 Nov"
+  }
+ ],
+ "briefs_title": "ALSO ON 26 NOVEMBER — BRIEFS 13-{total}",
+ "cards": [
+  {
+   "claim": false,
+   "headline": "2 Italians killed in Kuwait strike",
+   "motif": "wave",
+   "region": "MIDEAST",
+   "source": "Naharnet",
+   "summary": "Thu: two Italians killed in Iranian drone strike in Kuwait; EU chief urges pressure.",
+   "topic": "WAR"
+  },
+  {
+   "claim": false,
+   "headline": "Bangkok oil blast injures 9",
+   "motif": "peak",
+   "region": "ASIA",
+   "source": "Naharnet",
+   "summary": "Thu: blast and fire at Bangkok oil facility injures 9; three in critical condition.",
+   "topic": "DISASTER"
+  },
+  {
+   "claim": false,
+   "headline": "Bears rally past Lions 39-35",
+   "motif": "star",
+   "region": "AMERICAS",
+   "source": "Reuters",
+   "summary": "Thu: Williams hits Odunze with 3 seconds left as Bears win 39-35 in Detroit.",
+   "topic": "SPORT"
+  },
+  {
+   "claim": false,
+   "headline": "ActionSA takes Tshwane mayor",
+   "motif": "sun",
+   "region": "AFRICA",
+   "source": "Daily Maverick",
+   "summary": "Thu: ActionSA takes Tshwane mayor as ANC coalitions sweep Gauteng metros.",
+   "topic": "POLITICS"
+  },
+  {
+   "claim": false,
+   "headline": "5 Gaza buildings destroyed",
+   "motif": "columns",
+   "region": "MIDEAST",
+   "source": "Yeni Safak",
+   "summary": "Thu: Israeli airstrikes destroy five residential buildings in Gaza City.",
+   "topic": "WAR"
+  },
+  {
+   "claim": false,
+   "headline": "UN: 17 killed in Blue Nile strikes",
+   "motif": "wave",
+   "region": "AFRICA",
+   "source": "Radio Dabanga",
+   "summary": "Thu: UN condemns drone strikes that killed 17 civilians in Blue Nile.",
+   "topic": "WAR"
+  },
+  {
+   "claim": false,
+   "headline": "Europa League: Plzen 4-0 Benfica",
+   "motif": "sun",
+   "region": "EUROPE",
+   "source": "Reuters",
+   "summary": "Thu: Plzen thrash Benfica 4-0; Bournemouth and Milan win comebacks.",
+   "topic": "SPORT"
+  },
+  {
+   "claim": false,
+   "headline": "Trump: 'victory at hand' in Iran",
+   "motif": "star",
+   "region": "AMERICAS",
+   "source": "Yeni Safak",
+   "summary": "Thu: Trump tells troops victory is at hand in Iran on Thanksgiving calls.",
+   "topic": "POLITICS"
+  },
+  {
+   "claim": false,
+   "headline": "EU leaders meet on Ukraine loan",
+   "motif": "columns",
+   "region": "EUROPE",
+   "source": "Naharnet",
+   "summary": "Thu: EU leaders meet to bridge budget gaps and agree a new Ukraine loan.",
+   "topic": "POLITICS"
+  },
+  {
+   "claim": false,
+   "headline": "5 killed in Deir el-Balah",
+   "motif": "peak",
+   "region": "MIDEAST",
+   "source": "Al Jazeera",
+   "summary": "Thu: five Palestinians, incl. a deputy minister, killed in Deir el-Balah.",
+   "topic": "WAR"
+  },
+  {
+   "claim": false,
+   "headline": "China protests Japan ships",
+   "motif": "columns",
+   "region": "ASIA",
+   "source": "China FM",
+   "summary": "Thu: China protests Japanese ships near Diaoyu Islands, warns on S China Sea.",
+   "topic": "SECURITY"
+  },
+  {
+   "claim": false,
+   "headline": "UN tribunal: aid workers wrongly sacked",
+   "motif": "sun",
+   "region": "WORLD",
+   "source": "Al Jazeera",
+   "summary": "Thu: UN tribunal says UN wrongly sacked Palestinian aid workers in 2024.",
+   "topic": "POLITICS"
+  }
+ ],
+ "date_big": "THURSDAY 26 NOVEMBER 2026",
+ "date_check": "Left out on purpose: USTR tariff proposal (Wed 25 Nov), Netanyahu judges drop bribery (Wed 25 Nov), Solomons treaty signed (Wed 25 Nov), Trump/NATO urge Russia not to expand (Wed 25 Nov), Qantas Sydney go-around (Wed 25 Nov), NZ coalition loses majority (Fri 27 Nov), EU budget summit no deal (Fri 27 Nov).",
+ "date_check_title": "every story below happened or was first reported on 26 November 2026.",
+ "edition": "No. 20261126 · make.fun",
+ "footer": "Original flat drawings drawn in code · Sources: Reuters, AP, AFP, Al Jazeera · Claims attributed, not endorsed",
+ "masthead": "THE WORLD IN ONE IMAGE",
+ "numbers": [
+  "DAY IN NUMBERS",
+  "Bears 39-35",
+  "Plzen 4-0",
+  "17 killed in Blue Nile",
+  "9 hurt in Bangkok",
+  "800,000 lose power"
+ ],
+ "strap": "40 STORIES · 7 REGIONS · ONE PAGE"
+}
